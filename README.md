@@ -2,7 +2,7 @@
 
 Appli personnelle pour apprendre l'**espagnol** et l'**anglais** quand on est francophone, pensée pour les personnes dyslexiques : tout passe par l'écrit, rien par l'oreille.
 
-**Ouvrir l'appli :** https://lbluestorml.github.io/teachme/
+**Ouvrir l'appli :** https://lbluestorml.github.io/TeachMe/
 
 ## Installer sur iPhone
 
